@@ -1,24 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Star Bank Recommendation</span></h1><h2><span>1. О проекте</span></h2><p><span>Star Bank Recommendation — командный учебный backend-проект на Java и Spring Boot.</span></p><p><span>Приложение формирует персонализированные рекомендации банковских продуктов на основании транзакционных данных клиентов, фиксированных и динамически настраиваемых правил.</span></p><h2><span>2. Технологический стек</span></h2>
-Технология | Назначение
--- | --
-Java 17 | Язык программирования
-Spring Boot 4.1.2 | Фреймворк приложения
-Spring Web MVC | REST API
-H2 | Исходная база данных в режиме только для чтения
-PostgreSQL | Хранение динамических правил и статистики
-JDBC / JdbcTemplate | Чтение исходных данных
-Spring Data JPA | Доступ к PostgreSQL
-Liquibase | Управление изменениями схемы БД
-Caffeine | Кеширование метрик в памяти
-JUnit | Автоматизированное тестирование
-GitHub Actions | Непрерывная интеграция (CI)
-
-<p><span>Полная спецификация API: </span><a href="https://github.com/aaminter/star-bank-recommendation/blob/main/docs/openapi.yaml"><span>OpenAPI 3.0.3</span></a><span>.</span></p><h2><span>9. Требования к развёртыванию</span></h2><p><span>Для запуска приложения необходимы:</span></p><ul><li><p><span>Java 17.</span></p></li><li><p><span>PostgreSQL с доступом по JDBC.</span></p></li><li><p><span>Существующая исходная база H2.</span></p></li><li><p><span>Настроенные переменные окружения для подключения к базам данных.</span></p></li><li><p><span>Доступ к Telegram Bot API при включённой интеграции с Telegram.</span></p></li></ul><p><span>Сборка и тестирование:</span></p><pre><code><span>./mvnw clean verify</span></code></pre><p><span>Подготовка JAR-файла:</span></p><pre><code><span>./mvnw package</span></code></pre><p><span>Запуск:</span></p><pre><code><span>java -jar target/star-bank-recommendation-0.0.1-SNAPSHOT.jar</span></code></pre><p><span>В Windows PowerShell вместо </span><code><span>./mvnw</span></code><span> используется </span><code><span>mvnw.cmd</span></code><span>.</span></p><p><span>Подробная инструкция: </span><a href="https://github.com/aaminter/star-bank-recommendation/blob/main/docs/deployment.md"><span>Руководство по развёртыванию</span></a><span>.</span></p><h2><span>10. Управление проектом</span></h2><p><span>Для управления задачами и отслеживания реализации требований используются GitHub Issues и Pull Requests.</span></p><p><span>Предусмотрены следующие статусы задач:</span></p><p><strong><span>To Do → In Progress → Done</span></strong></p><p><span>Задача считается выполненной после слияния соответствующего Pull Request и успешного прохождения проверок CI.</span></p><p><span>Репозиторий проекта: </span><a href="https://github.com/aaminter/star-bank-recommendation"><span>aaminter/star-bank-recommendation</span></a></p><!--EndFragment-->
-</body>
-</html># Star Bank Recommendation
-
 ## 1. О проекте
 
 Star Bank Recommendation — командный учебный backend-проект на Java и Spring Boot.
